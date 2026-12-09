@@ -63,23 +63,9 @@ My interests lie at the intersection of **Software Engineering, Artificial Intel
 
 ### 🤝 Let's Connect
 
-- LinkedIn: [Add your LinkedIn URL]
-- Email: [Add your professional email]
-- GitHub: [Your GitHub Profile URL]
+- LinkedIn: [https://www.linkedin.com/in/shashikiran-boddu-7a66973a3/]
+- Email: [boddushashikiran@gmail.com]
+- GitHub: [boddushashikiran-cyber]
 
 ---
 
-*Always learning, building and improving.*<!--
-**boddushashikiran-cyber/boddushashikiran-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
